@@ -56,7 +56,13 @@
     <div class="border-t border-line">
         <div class="shell flex flex-col gap-3 py-6 text-[0.8125rem] text-ink-soft sm:flex-row sm:items-center sm:justify-between">
             <p>&copy; {{ now()->year }} {{ config('site.name') }}. {{ config('site.tagline') }}.</p>
-            <a href="mailto:{{ config('site.email') }}" class="transition-colors hover:text-ink">{{ config('site.email') }}</a>
+            <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+                <a href="mailto:{{ config('site.email') }}" class="transition-colors hover:text-ink">{{ config('site.email') }}</a>
+                <p>
+                    Curated by
+                    <a href="https://theordinaryagency.com" target="_blank" rel="noopener" class="text-ink underline decoration-line underline-offset-4 transition-colors hover:text-brand-ink">The Ordinary Agency</a>
+                </p>
+            </div>
         </div>
     </div>
 </footer>
